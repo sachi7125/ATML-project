@@ -1,0 +1,63 @@
+method,seed,cost
+Default,0,-4463357.859999999
+GA,0,-646379.95
+GA,1,-646407.95
+GA,2,-646411.95
+GA,3,-646357.95
+GA,4,-646379.95
+GA,5,-646353.95
+GA,6,-646365.95
+GA,7,-646383.95
+GA,8,-646475.95
+GA,9,-646533.95
+GA,10,-646379.95
+GA,11,-646551.95
+GA,12,-646381.95
+GA,13,-646511.95
+GA,14,-646383.95
+GA,15,-646379.95
+GA,16,-646533.95
+GA,17,-646381.95
+GA,18,-646357.95
+GA,19,-646359.95
+GA,20,-646395.95
+GA,21,-646515.95
+GA,22,-646401.95
+GA,23,-646381.95
+GA,24,-646359.95
+GA,25,-646415.95
+GA,26,-646437.95
+GA,27,-646415.95
+GA,28,-646395.95
+GA,29,-646533.95
+Random Search,0,-646421.95
+Random Search,1,-646453.95
+Random Search,2,-646383.95
+Random Search,3,-646419.95
+Random Search,4,-646383.95
+Random Search,5,-646445.95
+Random Search,6,-646597.95
+Random Search,7,-646421.95
+Random Search,8,-646589.95
+Random Search,9,-646601.95
+Random Search,10,-646455.95
+Random Search,11,-646563.95
+Random Search,12,-646481.95
+Random Search,13,-646429.95
+Random Search,14,-646429.95
+Random Search,15,-646401.95
+Random Search,16,-646571.95
+Random Search,17,-646375.95
+Random Search,18,-646403.95
+Random Search,19,-646403.95
+Random Search,20,-646439.95
+Random Search,21,-646367.95
+Random Search,22,-646479.95
+Random Search,23,-646541.95
+Random Search,24,-646429.95
+Random Search,25,-646423.95
+Random Search,26,-646393.95
+Random Search,27,-646549.95
+Random Search,28,-646561.95
+Random Search,29,-646433.95
+Grid Search,0,-646421.95
